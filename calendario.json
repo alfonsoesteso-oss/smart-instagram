@@ -404,6 +404,25 @@
       ]
     },
     {
+      "id": "2026-11-23-story-nube",
+      "tipo": "story",
+      "fecha": "2026-11-23T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-lunes-nube.jpg"
+      ]
+    },
+    {
+      "id": "2026-11-22-blog-38038",
+      "tipo": "imagen",
+      "fecha": "2026-11-23T17:37:00",
+      "medios": [
+        "medios/blog/2026-11-22-windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc.jpg"
+      ],
+      "servidor": "raw",
+      "texto": "📝 Nueva entrada en nuestro blog: «Windows 11 26H2 se instala solo: qué hacer en tu PC»\n\nMicrosoft ya instala Windows 11 26H2 automáticamente en PCs personales y de pymes. Qué cambia, si conviene actualizar y cómo prepararte para evitar sustos.\n\n👉 Léela completa en el enlace de nuestra bio o aquí:\nhttps://www.smart-informatica.es/windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc/\n\n#smartinformatica #madrid #blog #informatica #ciberseguridad #tecnologia #pymes #consejostech",
+      "origen": "https://www.smart-informatica.es/windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc/"
+    },
+    {
       "id": "2026-11-23-carrusel-nube",
       "tipo": "carrusel",
       "fecha": "2026-11-23T19:00:00",
@@ -420,6 +439,14 @@
       "texto": "La nube: dónde están realmente tus archivos ☁️\n\nNo es magia: son servidores de otra empresa. Desliza y descubre 6 ideas claras para usarla con cabeza: sincronizar no es hacer copia, cuidado con los enlaces compartidos y protege tu cuenta.\n\n¿Guardas tus archivos en la nube? Cuéntanoslo en comentarios 👇\nGuárdalo y compártelo con quien aún se pregunta dónde se guardan sus cosas.\n\nSíguenos para más consejos de informática y seguridad.\n\n#nube #cloud #almacenamiento #copiasdeseguridad #ciberseguridad #privacidad #tecnologia #consejostech #informatica #smartinformatica #madrid"
     },
     {
+      "id": "2026-11-24-story-incognito",
+      "tipo": "story",
+      "fecha": "2026-11-24T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-martes-incognito.jpg"
+      ]
+    },
+    {
       "id": "2026-11-24-reel-incognito",
       "tipo": "reel",
       "fecha": "2026-11-24T19:00:00",
@@ -427,6 +454,14 @@
         "medios/semana-7/reel-incognito.mp4"
       ],
       "texto": "¿El modo incógnito te hace invisible? 🕶️\n\nNo. Solo evita que se guarde el historial en ese dispositivo. Las webs que visitas, tu proveedor de internet o la red de tu empresa pueden seguir viendo tu actividad.\n\n¿Lo usabas pensando que te protegía? Cuéntanoslo en comentarios 👇\n\nSíguenos para más consejos de informática y seguridad.\n\n#modoincognito #privacidad #navegador #ciberseguridad #mitos #internet #tecnologia #consejostech #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-11-25-story-equipo",
+      "tipo": "story",
+      "fecha": "2026-11-25T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-miercoles-equipo.jpg"
+      ]
     },
     {
       "id": "2026-11-25-carrusel-equipo",
@@ -445,6 +480,14 @@
       "texto": "Antes de comprar un equipo para tu negocio: 6 preguntas 💻\n\nUso, disco y memoria, compatibilidad con tus programas, garantía y soporte, traslado de datos y seguridad desde el primer día. Con estas preguntas, comprarás lo que de verdad necesitas.\n\n¿Vas a renovar equipos? Te asesoramos con una revisión sin compromiso: escríbenos por mensaje directo.\n\n#pymes #autonomos #empresas #ordenadores #equiposinformaticos #soporteinformatico #consejostech #informatica #smartinformatica #madrid"
     },
     {
+      "id": "2026-11-26-story-contrasena",
+      "tipo": "story",
+      "fecha": "2026-11-26T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-jueves-contrasena.jpg"
+      ]
+    },
+    {
       "id": "2026-11-26-reel-contrasena",
       "tipo": "reel",
       "fecha": "2026-11-26T19:00:00",
@@ -452,6 +495,14 @@
         "medios/semana-7/reel-contrasena.mp4"
       ],
       "texto": "Frases típicas al olvidar la contraseña 🔑😅\n\n«Las ocho que recuerdo», «el correo de recuperación que ya no uso», «la apunto en un post-it»… Todos hemos estado ahí.\n\n¿Cuál es la tuya? Cuéntanoslo en comentarios 👇 Y etiqueta a quien siempre olvida sus claves.\n\nSíguenos: informática sin dramas.\n\n#humor #contraseñas #informaticos #oficina #trabajo #memes #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-11-27-story-outlook",
+      "tipo": "story",
+      "fecha": "2026-11-27T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-viernes-outlook.jpg"
+      ]
     },
     {
       "id": "2026-11-27-carrusel-outlook",
@@ -470,6 +521,14 @@
       "texto": "6 trucos de Outlook para ahorrar tiempo 📧\n\nAtajos de teclado de Outlook clásico para Windows: mensaje nuevo, responder, responder a todos, enviar, buscar e ir al calendario. Pequeños gestos que suman a diario.\n\n¿Cuál usarás desde hoy? Cuéntanoslo en comentarios 👇\nGuárdalo para tenerlo a mano y compártelo con quien use Outlook.\n\nSíguenos para más trucos de Windows, Office y seguridad.\n\n#outlook #microsoft #office #productividad #atajos #trucos #consejostech #tecnologia #informatica #smartinformatica #madrid"
     },
     {
+      "id": "2026-11-28-story-arranque",
+      "tipo": "story",
+      "fecha": "2026-11-28T12:00:00",
+      "medios": [
+        "medios/semana-7/story-auto-sabado-arranque.jpg"
+      ]
+    },
+    {
       "id": "2026-11-28-reel-pide-ayuda",
       "tipo": "reel",
       "fecha": "2026-11-28T19:00:00",
@@ -477,62 +536,6 @@
         "medios/semana-7/reel-pide-ayuda.mp4"
       ],
       "texto": "3 avisos de que tu ordenador pide ayuda 🆘\n\nTarda mucho más que antes en arrancar, se cuelga o se reinicia solo, o hace ruidos raros y se queda sin espacio. Si te suena, haz copia de seguridad antes de que falle y que lo revise un técnico.\n\n¿Te ha pasado? Cuéntanoslo en comentarios 👇 ¿Quieres que lo revisemos? Escríbenos sin compromiso.\n\nSíguenos para más consejos de informática.\n\n#ordenador #mantenimiento #copiasdeseguridad #pymes #soporteinformatico #consejostech #tecnologia #informatica #smartinformatica #madrid"
-    },
-    {
-      "id": "2026-11-29-story-resumen",
-      "tipo": "story",
-      "fecha": "2026-11-29T20:00:00",
-      "medios": [
-        "medios/semana-7/story-domingo-resumen.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-23-story-nube",
-      "tipo": "story",
-      "fecha": "2026-11-23T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-lunes-nube.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-24-story-incognito",
-      "tipo": "story",
-      "fecha": "2026-11-24T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-martes-incognito.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-25-story-equipo",
-      "tipo": "story",
-      "fecha": "2026-11-25T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-miercoles-equipo.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-26-story-contrasena",
-      "tipo": "story",
-      "fecha": "2026-11-26T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-jueves-contrasena.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-27-story-outlook",
-      "tipo": "story",
-      "fecha": "2026-11-27T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-viernes-outlook.jpg"
-      ]
-    },
-    {
-      "id": "2026-11-28-story-arranque",
-      "tipo": "story",
-      "fecha": "2026-11-28T12:00:00",
-      "medios": [
-        "medios/semana-7/story-auto-sabado-arranque.jpg"
-      ]
     },
     {
       "id": "2026-11-29-story-preguntas",
@@ -543,15 +546,95 @@
       ]
     },
     {
-      "id": "2026-11-22-blog-38038",
-      "tipo": "imagen",
-      "fecha": "2026-11-23T17:37:00",
+      "id": "2026-11-29-story-resumen",
+      "tipo": "story",
+      "fecha": "2026-11-29T20:00:00",
       "medios": [
-        "medios/blog/2026-11-22-windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc.jpg"
+        "medios/semana-7/story-domingo-resumen.jpg"
+      ]
+    },
+    {
+      "id": "2026-11-30-carrusel-teams",
+      "tipo": "carrusel",
+      "fecha": "2026-11-30T19:00:00",
+      "medios": [
+        "medios/semana-8/carrusel-teams-01.jpg",
+        "medios/semana-8/carrusel-teams-02.jpg",
+        "medios/semana-8/carrusel-teams-03.jpg",
+        "medios/semana-8/carrusel-teams-04.jpg",
+        "medios/semana-8/carrusel-teams-05.jpg",
+        "medios/semana-8/carrusel-teams-06.jpg",
+        "medios/semana-8/carrusel-teams-07.jpg",
+        "medios/semana-8/carrusel-teams-08.jpg"
       ],
-      "servidor": "raw",
-      "texto": "📝 Nueva entrada en nuestro blog: «Windows 11 26H2 se instala solo: qué hacer en tu PC»\n\nMicrosoft ya instala Windows 11 26H2 automáticamente en PCs personales y de pymes. Qué cambia, si conviene actualizar y cómo prepararte para evitar sustos.\n\n👉 Léela completa en el enlace de nuestra bio o aquí:\nhttps://www.smart-informatica.es/windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc/\n\n#smartinformatica #madrid #blog #informatica #ciberseguridad #tecnologia #pymes #consejostech",
-      "origen": "https://www.smart-informatica.es/windows-11-26h2-se-instala-solo-que-hacer-en-tu-pc/"
+      "texto": "6 trucos de Teams para ir más rápido 💻\n\nSilenciar el micro, encender la cámara, levantar la mano, buscar, ampliar el cuadro de mensaje y ver todos los atajos. Pequeños gestos que se notan en cada reunión.\n\n¿Cuál usarás desde hoy? Cuéntanoslo en comentarios 👇\nGuárdalo y compártelo con tu equipo.\n\nSíguenos para más trucos de Windows, Office y seguridad.\n\n#teams #microsoftteams #microsoft365 #productividad #atajos #teletrabajo #trucos #consejostech #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-01-reel-actualizaciones-movil",
+      "tipo": "reel",
+      "fecha": "2026-12-01T19:00:00",
+      "medios": [
+        "medios/semana-8/reel-actualizaciones-movil.mp4"
+      ],
+      "texto": "¿Pospones las actualizaciones del móvil? 📱\n\nCierran fallos de seguridad, corrigen errores y mantienen tus apps al día. Antes de actualizar: haz una copia de seguridad y conéctalo al Wi-Fi y al cargador.\n\n¿Cuánto llevas dándole a «Más tarde»? Cuéntanoslo en comentarios 👇\n\nSíguenos para más consejos de informática y seguridad.\n\n#movil #smartphone #actualizaciones #ciberseguridad #seguridadinformatica #android #iphone #consejostech #tecnologia #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-02-carrusel-rgpd-autonomos",
+      "tipo": "carrusel",
+      "fecha": "2026-12-02T19:00:00",
+      "medios": [
+        "medios/semana-8/carrusel-rgpd-autonomos-01.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-02.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-03.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-04.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-05.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-06.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-07.jpg",
+        "medios/semana-8/carrusel-rgpd-autonomos-08.jpg"
+      ],
+      "texto": "RGPD para autónomos: 6 ideas clave 🔐\n\nSi tienes clientes, tratas datos personales. Desliza: quién eres y para qué usas los datos, pedir solo lo necesario, contratos con proveedores, seguridad y qué hacer ante una brecha.\n\n¿Quieres saber cómo estás? Te revisamos tu situación sin compromiso: escríbenos por mensaje directo.\n\nContenido divulgativo. No sustituye al asesoramiento legal.\n\n#rgpd #lopdgdd #proteccióndedatos #autonomos #pymes #ciberseguridad #empresas #emprendedores #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-03-reel-pestanas",
+      "tipo": "reel",
+      "fecha": "2026-12-03T19:00:00",
+      "medios": [
+        "medios/semana-8/reel-pestanas.mp4"
+      ],
+      "texto": "Frases típicas con las pestañas del navegador 🗂️😅\n\n«Tengo 47 abiertas», «va lentísimo», «esa no la cierro»… Todos hemos estado ahí.\n\n¿Cuántas tienes abiertas ahora mismo? Cuéntanoslo en comentarios 👇 Y etiqueta a ese compañero que nunca cierra ninguna.\n\nSíguenos: informática sin dramas.\n\n#humor #navegador #pestañas #oficina #informaticos #tecnologia #memes #trabajo #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-04-carrusel-propositos-2027",
+      "tipo": "carrusel",
+      "fecha": "2026-12-04T19:00:00",
+      "medios": [
+        "medios/semana-8/carrusel-propositos-2027-01.jpg",
+        "medios/semana-8/carrusel-propositos-2027-02.jpg",
+        "medios/semana-8/carrusel-propositos-2027-03.jpg",
+        "medios/semana-8/carrusel-propositos-2027-04.jpg",
+        "medios/semana-8/carrusel-propositos-2027-05.jpg",
+        "medios/semana-8/carrusel-propositos-2027-06.jpg",
+        "medios/semana-8/carrusel-propositos-2027-07.jpg",
+        "medios/semana-8/carrusel-propositos-2027-08.jpg"
+      ],
+      "texto": "6 propósitos informáticos para 2027 🎯\n\nCopia de seguridad automática, verificación en dos pasos, contraseñas únicas, actualizaciones al día, limpieza digital y una revisión técnica al año. Pequeños hábitos que ahorran sustos.\n\n¿Cuál es el tuyo? Cuéntanoslo en comentarios 👇\nGuárdalo y compártelo con quien necesite un empujón.\n\nSíguenos para más consejos de informática y seguridad.\n\n#propositos2027 #añonuevo #ciberseguridad #copiasdeseguridad #contraseñas #productividad #consejostech #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-05-reel-antivirus",
+      "tipo": "reel",
+      "fecha": "2026-12-05T19:00:00",
+      "medios": [
+        "medios/semana-8/reel-antivirus.mp4"
+      ],
+      "texto": "¿Con antivirus ya estás protegido? 🛡️\n\nAyuda mucho, pero no basta: también cuentan las actualizaciones, las contraseñas distintas, las copias de seguridad y no pulsar en enlaces dudosos.\n\n¿Qué más haces tú para protegerte? Cuéntanoslo en comentarios 👇\n\nSíguenos para más consejos de informática y seguridad.\n\n#antivirus #ciberseguridad #seguridadinformatica #mitos #phishing #privacidad #consejostech #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-06-story-resumen",
+      "tipo": "story",
+      "fecha": "2026-12-06T20:00:00",
+      "medios": [
+        "medios/semana-8/story-domingo-resumen.jpg"
+      ]
     }
   ]
 }
