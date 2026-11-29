@@ -1,0 +1,107 @@
+PACK SEMANA 8 · 30 nov – 6 dic 2026 · Smart Informática (@smartinformatica.es)
+
+ESTADO: BORRADOR en borrador/semana-8. No se publica nada hasta que respondas 'ok'.
+
+CALENDARIO (publicación automática solo tras el 'ok')
+- 2026-11-30 19:00 · carrusel · 2026-11-30-carrusel-teams
+- 2026-12-01 19:00 · reel · 2026-12-01-reel-actualizaciones-movil
+- 2026-12-02 19:00 · carrusel · 2026-12-02-carrusel-rgpd-autonomos
+- 2026-12-03 19:00 · reel · 2026-12-03-reel-pestanas
+- 2026-12-04 19:00 · carrusel · 2026-12-04-carrusel-propositos-2027
+- 2026-12-05 19:00 · reel · 2026-12-05-reel-antivirus
+- 2026-12-06 20:00 · story · 2026-12-06-story-resumen
+
+STORIES CON STICKER (las subes tú a mano; mejor mañana/mediodía)
+- Lunes: stories/lunes-story-teams.png → Encuesta: ¿Usas Teams en el trabajo? Opciones: Sí / No
+- Martes: stories/martes-story-actualizaciones.png → Encuesta: ¿Pospones las actualizaciones del móvil? Opciones: Siempre / A veces
+- Miércoles: stories/miercoles-story-rgpd.png → Encuesta: ¿Sabes qué datos de clientes tratas en tu negocio? Opciones: Sí / No estoy seguro
+- Jueves: stories/jueves-story-pestanas.png → Encuesta: ¿Cuántas pestañas tienes abiertas ahora? Opciones: Menos de 10 / Más de 10
+- Viernes: stories/viernes-story-propositos.png → Encuesta: ¿Cuál será tu propósito informático para 2027? Opciones: Copias / Contraseñas
+- Sábado: stories/sabado-story-antivirus.png → Encuesta: ¿Crees que el antivirus basta para protegerte? Opciones: Sí / No (respuesta: no basta)
+- Domingo: stories/domingo-story-2-preguntas.png → Caja de preguntas: 'Pregúntale a un informático lo que quieras'. El resumen (story 1) se publica solo a las 20:00.
+
+============================================================
+2026-11-30-carrusel-teams  (carrusel, 2026-11-30T19:00:00)
+============================================================
+6 trucos de Teams para ir más rápido 💻
+
+Silenciar el micro, encender la cámara, levantar la mano, buscar, ampliar el cuadro de mensaje y ver todos los atajos. Pequeños gestos que se notan en cada reunión.
+
+¿Cuál usarás desde hoy? Cuéntanoslo en comentarios 👇
+Guárdalo y compártelo con tu equipo.
+
+Síguenos para más trucos de Windows, Office y seguridad.
+
+#teams #microsoftteams #microsoft365 #productividad #atajos #teletrabajo #trucos #consejostech #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-01-reel-actualizaciones-movil  (reel, 2026-12-01T19:00:00)
+============================================================
+¿Pospones las actualizaciones del móvil? 📱
+
+Cierran fallos de seguridad, corrigen errores y mantienen tus apps al día. Antes de actualizar: haz una copia de seguridad y conéctalo al Wi-Fi y al cargador.
+
+¿Cuánto llevas dándole a «Más tarde»? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#movil #smartphone #actualizaciones #ciberseguridad #seguridadinformatica #android #iphone #consejostech #tecnologia #smartinformatica #madrid
+
+============================================================
+2026-12-02-carrusel-rgpd-autonomos  (carrusel, 2026-12-02T19:00:00)
+============================================================
+RGPD para autónomos: 6 ideas clave 🔐
+
+Si tienes clientes, tratas datos personales. Desliza: quién eres y para qué usas los datos, pedir solo lo necesario, contratos con proveedores, seguridad y qué hacer ante una brecha.
+
+¿Quieres saber cómo estás? Te revisamos tu situación sin compromiso: escríbenos por mensaje directo.
+
+Contenido divulgativo. No sustituye al asesoramiento legal.
+
+#rgpd #lopdgdd #proteccióndedatos #autonomos #pymes #ciberseguridad #empresas #emprendedores #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-03-reel-pestanas  (reel, 2026-12-03T19:00:00)
+============================================================
+Frases típicas con las pestañas del navegador 🗂️😅
+
+«Tengo 47 abiertas», «va lentísimo», «esa no la cierro»… Todos hemos estado ahí.
+
+¿Cuántas tienes abiertas ahora mismo? Cuéntanoslo en comentarios 👇 Y etiqueta a ese compañero que nunca cierra ninguna.
+
+Síguenos: informática sin dramas.
+
+#humor #navegador #pestañas #oficina #informaticos #tecnologia #memes #trabajo #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-04-carrusel-propositos-2027  (carrusel, 2026-12-04T19:00:00)
+============================================================
+6 propósitos informáticos para 2027 🎯
+
+Copia de seguridad automática, verificación en dos pasos, contraseñas únicas, actualizaciones al día, limpieza digital y una revisión técnica al año. Pequeños hábitos que ahorran sustos.
+
+¿Cuál es el tuyo? Cuéntanoslo en comentarios 👇
+Guárdalo y compártelo con quien necesite un empujón.
+
+Síguenos para más consejos de informática y seguridad.
+
+#propositos2027 #añonuevo #ciberseguridad #copiasdeseguridad #contraseñas #productividad #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-05-reel-antivirus  (reel, 2026-12-05T19:00:00)
+============================================================
+¿Con antivirus ya estás protegido? 🛡️
+
+Ayuda mucho, pero no basta: también cuentan las actualizaciones, las contraseñas distintas, las copias de seguridad y no pulsar en enlaces dudosos.
+
+¿Qué más haces tú para protegerte? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#antivirus #ciberseguridad #seguridadinformatica #mitos #phishing #privacidad #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+TEMAS DE LA SEMANA 8 (no repetir): trucos de Teams (atajos); actualizar el móvil; RGPD para autónomos (6 ideas); humor de las pestañas del navegador; propósitos informáticos 2027; mito del antivirus.
+HISTORIAL ACUMULADO: estafas SMS/WhatsApp; atajos Windows; contraseñas débiles; RGPD 5 cosas; frases de informático; IA en el día a día; copias 3-2-1; semana 2: WhatsApp, mitos de ciberseguridad, Microsoft 365, 'no hagas esto en el trabajo', móvil lento, vender tu ordenador; semana 3: Wi-Fi, cuenta hackeada, contrato de mantenimiento, humor videollamada, atajos Excel, sustos Halloween; semana 4: phishing por email, VPN, teletrabajo seguro, humor impresora, trucos Windows 11, pérdida del móvil; semana 5: gestor de contraseñas, ransomware, Black Friday, Wi-Fi lento en casa, servicios de Smart, humor archivo borrado; semana 6: verificación en dos pasos, reiniciar el portátil, bajas de empleados, portátil caliente, códigos QR, humor correo; semana 7: la nube, modo incógnito, comprar un equipo, humor contraseña olvidada, atajos Outlook, 3 avisos de que el ordenador pide ayuda.
+IDEAS SEMANA 9 (7-13 dic): detrás de cámaras del equipo; caso de recuperación de datos (solo con caso real autorizado y anonimizado); regalos tech seguros en Navidad; estafas típicas de Navidad y paquetería; trucos de Excel/Word; humor de fin de año en la oficina; copia de seguridad antes de las vacaciones.
+MÉTRICAS: cuando puedas, envíame alcance/guardados/compartidos de las semanas anteriores para ajustar qué formato funciona mejor.
+A REVISAR: (1) Carrusel RGPD para autónomos (miércoles): contenido legal divulgativo con pie de aviso en todas las diapositivas. Comprueba que te encajan: «aviso a la AEPD en un máximo de 72 horas cuando proceda», «conviene tener el contrato de encargado de tratamiento» y la oferta de 'revisión sin compromiso'. (2) Carrusel Teams: atajos Ctrl+Shift+M (micrófono), Ctrl+Shift+O (cámara), Ctrl+Shift+K (levantar la mano), Ctrl+E (buscar), Ctrl+Shift+X (ampliar cuadro de mensaje) y Ctrl+. (lista de atajos); pueden variar algo entre el Teams clásico y el nuevo. (3) Reel actualizaciones del móvil: consejos generales, sin marcas ni cifras. (4) Reel antivirus: «ayuda mucho pero no basta». (5) Humor de pestañas y propósitos 2027: sin datos técnicos delicados.
