@@ -1,0 +1,107 @@
+PACK SEMANA 9 · 7 – 13 dic 2026 · Smart Informática (@smartinformatica.es)
+
+ESTADO: BORRADOR. No se publica nada hasta que respondas 'ok'.
+
+CALENDARIO (publicación automática solo tras el 'ok')
+- 2026-12-07 19:00 · carrusel · 2026-12-07-carrusel-estrenar-tecnologia
+- 2026-12-08 19:00 · reel · 2026-12-08-reel-bateria-toda-la-noche
+- 2026-12-09 19:00 · carrusel · 2026-12-09-carrusel-cierre-de-ano
+- 2026-12-10 19:00 · reel · 2026-12-10-reel-informatico-en-navidad
+- 2026-12-11 19:00 · carrusel · 2026-12-11-carrusel-regalos-conectados
+- 2026-12-12 19:00 · reel · 2026-12-12-reel-antes-de-regalar-tu-movil
+- 2026-12-13 20:00 · story · 2026-12-13-story-resumen
+
+STORIES CON STICKER (las subes tú a mano; mejor mañana/mediodía)
+- Lunes: stories/lunes-story-estrenar.png → Encuesta: ¿Vas a estrenar tecnología estas Navidades? Opciones: Sí / No
+- Martes: stories/martes-story-bateria.png → Encuesta: ¿Cargas el móvil toda la noche? Opciones: Sí / No (el reel explica el mito)
+- Miércoles: stories/miercoles-story-copia.png → Encuesta: ¿Has probado alguna vez restaurar una copia de seguridad? Opciones: Sí / Nunca
+- Jueves: stories/jueves-story-informatico.png → Encuesta: ¿Eres el informático de la familia? Opciones: Sí / Ni quiero
+- Viernes: stories/viernes-story-conectados.png → Encuesta: ¿Has cambiado la contraseña por defecto de tus dispositivos? Opciones: Sí / No
+- Sábado: stories/sabado-story-movil-viejo.png → Encuesta: ¿Qué haces con tu móvil viejo? Opciones: Lo guardo / Lo regalo o vendo
+- Domingo: stories/domingo-story-2-preguntas.png → Caja de preguntas: 'Pregúntale a un informático lo que quieras'. El resumen (story 1) se publica solo a las 20:00.
+
+============================================================
+2026-12-07-carrusel-estrenar-tecnologia  (carrusel, 2026-12-07T19:00:00)
+============================================================
+Estrenas móvil u ordenador: 6 pasos antes de usarlo 🎁
+
+Actualizar, poner bloqueo, activar la localización, la copia automática, la verificación en dos pasos y descargar solo de tiendas oficiales. Cinco minutos que te ahorran disgustos.
+
+¿Vas a estrenar tecnología estas Navidades? Cuéntanoslo en comentarios 👇
+Guárdalo y compártelo con quien va a estrenar algo.
+
+Síguenos para más consejos de informática y seguridad.
+
+#tecnologia #navidad #moviles #ordenadores #ciberseguridad #seguridadinformatica #consejostech #trucos #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-08-reel-bateria-toda-la-noche  (reel, 2026-12-08T19:00:00)
+============================================================
+¿Cargar el móvil toda la noche lo estropea? 🔋
+
+Los móviles actuales dejan de cargar al llegar al 100 %. Lo que más desgasta la batería es el calor: evita el sol, el coche o dejarlo bajo la almohada, usa un cargador de calidad y activa la carga optimizada si tu móvil la tiene.
+
+¿Lo cargas de noche? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#bateria #moviles #mitos #smartphone #tecnologia #trucos #consejostech #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-09-carrusel-cierre-de-ano  (carrusel, 2026-12-09T19:00:00)
+============================================================
+Cierre de año: 6 revisiones informáticas para tu pyme 🗓️
+
+Probar la copia de seguridad, revisar accesos, actualizar equipos y router, anotar qué caduca, repasar tu documentación de protección de datos y hacer inventario de equipos. Media hora ahora te ahorra sustos en enero.
+
+¿Quieres que lo revisemos contigo? Te hacemos una revisión sin compromiso: escríbenos por mensaje directo.
+
+Contenido divulgativo. No sustituye al asesoramiento legal.
+
+#pymes #autonomos #empresas #copiasdeseguridad #ciberseguridad #rgpd #soporteinformatico #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-10-reel-informatico-en-navidad  (reel, 2026-12-10T19:00:00)
+============================================================
+Cosas que oye un informático en Navidad 🎄😅
+
+«¿Me miras el móvil de mi tío?», «¿Qué pegatina?» y el clásico «mi cuñado dice que tengo virus». Si eres el informático de la familia, esto es para ti.
+
+¿Cuál te han dicho a ti? Cuéntanoslo en comentarios 👇 Y etiqueta al informático de tu familia.
+
+Síguenos: informática sin dramas.
+
+#humor #navidad #informaticos #familia #memes #tecnologia #trabajo #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-11-carrusel-regalos-conectados  (carrusel, 2026-12-11T19:00:00)
+============================================================
+Regalos conectados: 6 ajustes antes de usarlos 📷
+
+Cámaras, altavoces, relojes o juguetes con Wi-Fi: cambia la contraseña por defecto, actualiza, usa una red aparte, desactiva lo que no uses, protege la cuenta de la app y revisa los permisos y la privacidad.
+
+¿Vas a regalar o te van a regalar algo conectado? Cuéntanoslo en comentarios 👇
+Guárdalo y compártelo antes de que llegue el día.
+
+Síguenos para más consejos de informática y seguridad.
+
+#regalos #navidad #iot #wifi #privacidad #ciberseguridad #tecnologia #consejostech #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-12-reel-antes-de-regalar-tu-movil  (reel, 2026-12-12T19:00:00)
+============================================================
+Antes de regalar o vender tu móvil viejo 📱
+
+1) Copia tus fotos y datos. 2) Cierra sesión en tus cuentas. 3) Desactiva «Buscar mi móvil» (Buscar mi iPhone o Encontrar mi dispositivo). 4) Restablécelo de fábrica. 5) Quita la SIM y la tarjeta SD.
+
+¿Te faltaba algún paso? Cuéntanoslo en comentarios 👇 Guárdalo para cuando toque cambiar de móvil.
+
+Síguenos para más consejos de informática y seguridad.
+
+#moviles #privacidad #reciclaje #segundamano #seguridad #tecnologia #consejostech #informatica #smartinformatica #madrid
+
+TEMAS DE LA SEMANA 9 (no repetir): estrenar móvil/ordenador (6 pasos); mito de cargar el móvil de noche; cierre de año informático para pymes (6 revisiones); humor «informático en Navidad»; regalos conectados (6 ajustes); antes de regalar o vender tu móvil.
+HISTORIAL ACUMULADO: semanas 1-8 (ver textos anteriores en el Project) más esta semana.
+IDEAS SEMANA 10 (14-20 dic): qué hacer si tu móvil se moja; cómo comprobar si una web es de fiar; fotos de Navidad: dónde guardarlas; trucos de WhatsApp para felicitar; detrás de cámaras del equipo; resumen del año.
+MÉTRICAS: cuando puedas, envíame alcance/guardados/compartidos de las semanas anteriores para ajustar qué formato funciona mejor.
+A REVISAR: (1) Carrusel del miércoles (cierre de año): menciona protección de datos de forma general, con el pie legal en todas las diapositivas; confirma que te encaja ofrecer 'revisión sin compromiso'. (2) Reel de la batería: «los móviles actuales dejan de cargar al llegar al 100 %; lo que más desgasta es el calor»; es un consejo general, sin cifras. (3) Reel del móvil viejo: el nombre de «Buscar mi móvil» varía según marca (Buscar mi iPhone, Encontrar mi dispositivo). (4) Carrusel de regalos conectados: la 'Wi-Fi de invitados' depende de que el router lo permita. (5) Humor de Navidad: sin marcas ni personas reales. No hay imágenes generadas con IA.
