@@ -2,17 +2,8 @@
   "desde": "2026-11-05T00:00:00",
   "vistos": [
     38036,
-    38038
+    38038,
+    38040
   ],
-  "pendientes": [
-    {
-      "id": 38040,
-      "fecha": "2026-12-09T22:51:56",
-      "link": "https://www.smart-informatica.es/whatsapp-avisa-de-estafas-como-funciona-la-nueva-alerta/",
-      "titulo": "WhatsApp avisa de estafas: cómo funciona la nueva alerta",
-      "extracto": "WhatsApp ya detecta estafas en tu móvil sin leer tus chats. Te explicamos cómo funciona la nueva alerta, qué protege y cómo blindar tu cuenta y tu empresa.",
-      "medio": "medios/blog/2026-12-09-whatsapp-avisa-de-estafas-como-funciona-la-nueva-alerta.jpg",
-      "detectada": "2026-12-10T00:31:54+01:00"
-    }
-  ]
+  "pendientes": []
 }
