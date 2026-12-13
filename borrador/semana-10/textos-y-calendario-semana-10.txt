@@ -1,0 +1,111 @@
+PACK SEMANA 10 · 14 – 20 dic 2026 · Smart Informática (@smartinformatica.es)
+
+ESTADO: BORRADOR. No se publica nada hasta que respondas 'ok'.
+
+CALENDARIO
+- 2026-12-14 19:00 · carrusel · 2026-12-14-carrusel-factura-iban
+- 2026-12-15 19:00 · reel · 2026-12-15-reel-falso-tecnico
+- 2026-12-16 19:00 · carrusel · 2026-12-16-carrusel-atajos-word
+- 2026-12-17 19:00 · reel · 2026-12-17-reel-usb-encontrado
+- 2026-12-18 19:00 · carrusel · 2026-12-18-carrusel-correo-dominio
+- 2026-12-19 19:00 · reel · 2026-12-19-reel-antes-de-vacaciones
+- 2026-12-20 20:00 · story · 2026-12-20-story-resumen
+
+STORIES CON STICKER (las subes tú a mano; mejor mañana o mediodía)
+- Lunes: stories/lunes-story-factura.png → Encuesta. Opciones: Siempre / No siempre
+- Martes: stories/martes-story-llamada.png → Encuesta. Opciones: Sí / No
+- Miércoles: stories/miercoles-story-word.png → Encuesta. Opciones: Sí / Casi nunca
+- Jueves: stories/jueves-story-usb.png → Encuesta. Opciones: Sí / Ni loco
+- Viernes: stories/viernes-story-correo.png → Encuesta. Opciones: Sí / No
+- Sábado: stories/sabado-story-vacaciones.png → Encuesta. Opciones: Sí / Imposible
+- Domingo: stories/domingo-story-2-preguntas.png → Caja de preguntas. El resumen (story 1) se publica solo a las 20:00.
+
+============================================================
+2026-12-14-carrusel-factura-iban  (carrusel, 2026-12-14T19:00:00)
+============================================================
+La factura con el IBAN cambiado: cómo frenar este fraude 🧾⚠️
+
+Llega un correo que parece de tu proveedor: «A partir de ahora, ingresa en esta otra cuenta». Antes de pagar, confirma por un teléfono que ya tuvieras guardado. Desliza y repasa los 6 pasos.
+
+¿Tenéis una norma para los cambios de cuenta? Cuéntanoslo en comentarios 👇 ¿Quieres que revisemos la seguridad de vuestro correo? Escríbenos sin compromiso.
+
+Guárdalo y pásaselo a quien paga las facturas.
+
+Síguenos para más consejos de informática y seguridad.
+
+#fraude #estafas #facturas #iban #ciberseguridad #pymes #autonomos #asesorias #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-15-reel-falso-tecnico  (reel, 2026-12-15T19:00:00)
+============================================================
+«Le llamamos del soporte técnico» 📞🚨
+
+Si no has pedido ayuda, desconfía. No instales nada, no des claves ni datos del banco: cuelga y llama a tu informático de confianza.
+
+¿Te ha pasado? Cuéntanoslo en comentarios 👇 Y compártelo con quien pueda caer.
+
+Síguenos para más consejos de informática y seguridad.
+
+#estafas #estafatelefonica #soportetecnico #ciberseguridad #fraude #seguridadinformatica #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-16-carrusel-atajos-word  (carrusel, 2026-12-16T19:00:00)
+============================================================
+6 atajos de Word que ahorran tiempo ⌨️
+
+Cambiar mayúsculas, repetir la última acción, saltar de página, volver donde estabas, buscar sinónimos y revisar la ortografía. Para Word de escritorio en Windows.
+
+¿Cuál no conocías? Cuéntanoslo en comentarios 👇
+Guárdalo para tenerlo a mano y compártelo con quien pasa el día en Word.
+
+Síguenos para más consejos de informática y seguridad.
+
+#word #microsoftword #office #atajos #trucos #productividad #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-17-reel-usb-encontrado  (reel, 2026-12-17T19:00:00)
+============================================================
+Te encuentras un USB… ¿lo conectas? 🤔
+
+Mejor que no: puede llevar un programa malicioso o hacerse pasar por un teclado. Entrégalo a tu informático o responsable y, si ya lo conectaste, avisa cuanto antes.
+
+¿Lo habrías conectado? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#usb #ciberseguridad #seguridadinformatica #oficina #malware #pymes #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-18-carrusel-correo-dominio  (carrusel, 2026-12-18T19:00:00)
+============================================================
+6 razones para tener un correo con tu propio dominio 📧
+
+Más confianza, cuentas que son de la empresa, direcciones para cada cosa y la seguridad controlada desde un solo sitio.
+
+¿Seguís con una cuenta gratuita? Te ayudamos a dar el paso: escríbenos, revisión sin compromiso.
+
+Síguenos para más consejos de informática y seguridad.
+
+#correoempresarial #dominio #email #pymes #autonomos #negocios #ciberseguridad #consejostech #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-19-reel-antes-de-vacaciones  (reel, 2026-12-19T19:00:00)
+============================================================
+El último día antes de vacaciones 🏖️😅
+
+«Es una cosita de nada»… a las seis menos cinco. Y esa contraseña en un pósit. Antes de irte: claves a buen recaudo y copia de seguridad probada.
+
+¿Cuál te suena más? Cuéntanoslo en comentarios 👇 Y etiqueta a quien siempre deja todo para el último día.
+
+Síguenos: informática sin dramas.
+
+#humor #oficina #vacaciones #navidad #informaticos #trabajo #memes #tecnologia #informatica #smartinformatica #madrid
+
+TEMAS DE LA SEMANA 10 (no repetir): fraude del IBAN cambiado; llamada del falso soporte técnico; atajos de Word; USB encontrado; correo con dominio propio; humor último día antes de vacaciones.
+IDEAS SEMANA 11 (21-27 dic): felicitación de Navidad del equipo; estafas de Navidad (falsas felicitaciones y sorteos); ordenar las fotos del móvil; trucos de PowerPoint; repaso de lo mejor de 2026.
+
+A REVISAR
+1. No hay contenido RGPD ni legal esta semana.
+2. IBAN: se menciona el teléfono 017 de INCIBE.
+3. Word: atajos de la versión de escritorio para Windows.
+4. CTA de negocio: confirma que te encaja ofrecer 'revisión sin compromiso' del correo y ayuda para migrar a dominio propio.
