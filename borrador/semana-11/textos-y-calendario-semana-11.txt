@@ -1,0 +1,113 @@
+PACK SEMANA 11 · 21 – 27 dic 2026 · Smart Informática (@smartinformatica.es)
+
+ESTADO: BORRADOR. No se publica nada hasta que respondas 'ok'.
+
+CALENDARIO
+- 2026-12-21 19:00 · carrusel · 2026-12-21-carrusel-estafas-navidad
+- 2026-12-22 19:00 · reel · 2026-12-22-reel-red-invitados
+- 2026-12-23 19:00 · carrusel · 2026-12-23-carrusel-brecha
+- 2026-12-24 19:00 · reel · 2026-12-24-reel-album-compartido
+- 2026-12-25 19:00 · carrusel · 2026-12-25-carrusel-sobremesa
+- 2026-12-26 19:00 · reel · 2026-12-26-reel-limpiar-portatil
+- 2026-12-27 20:00 · story · 2026-12-27-story-resumen
+
+STORIES CON STICKER (las subes tú a mano; mejor mañana o mediodía)
+- Lunes: stories/lunes-story-estafas-navidad.png → Encuesta: ¿Has recibido algún mensaje sospechoso estas Navidades? Opciones: Sí / No
+- Martes: stories/martes-story-red-invitados.png → Encuesta: ¿Tu Wi-Fi tiene red de invitados? Opciones: Sí / No lo sé
+- Miércoles: stories/miercoles-story-brecha.png → Encuesta: ¿Sabrías qué hacer ante una brecha de seguridad? Opciones: Sí / No del todo
+- Jueves: stories/jueves-story-fotos.png → Encuesta: ¿Cuántas fotos haces en Nochebuena? Opciones: Pocas / Demasiadas
+- Viernes: stories/viernes-story-informatico-familia.png → Encuesta: ¿Eres el informático de la familia? Opciones: Sí / Por desgracia
+- Sábado: stories/sabado-story-teclado.png → Encuesta: ¿Cuándo limpiaste por última vez tu teclado? Opciones: Este mes / Nunca
+- Domingo: stories/domingo-story-2-preguntas.png → Caja de preguntas: 'Pregúntale a un informático lo que quieras'. El resumen (story 1) se publica solo a las 20:00.
+
+============================================================
+2026-12-21-carrusel-estafas-navidad  (carrusel, 2026-12-21T19:00:00)
+============================================================
+6 trampas de Navidad en internet 🎄⚠️
+
+Felicitaciones con enlace, premios que no esperabas, chollos imposibles, paquetes falsos, donativos con prisa y el familiar «en apuros». Desliza y repásalas antes de pulsar nada.
+
+¿Has visto alguna estas fiestas? Cuéntanoslo en comentarios 👇
+Guárdalo y compártelo con quien más lo necesite. Y si tienes dudas, el 017 de INCIBE te ayuda.
+
+Síguenos para más consejos de informática y seguridad.
+
+#navidad #estafas #fraude #ciberseguridad #comprasonline #phishing #seguridadinformatica #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-22-reel-red-invitados  (reel, 2026-12-22T19:00:00)
+============================================================
+Visitas en casa: ¿les das la clave del Wi-Fi? 📶🎄
+
+Usa la red de invitados: actívala en el router, ponle una clave distinta a la principal y cámbiala cuando se vayan. Si tu router no la tiene, pregunta a tu operador.
+
+¿Tienes red de invitados? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#wifi #router #redinvitados #navidad #ciberseguridad #seguridadinformatica #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-23-carrusel-brecha  (carrusel, 2026-12-23T19:00:00)
+============================================================
+Brecha de seguridad: qué hacer en las primeras 72 horas 🚨🔐
+
+Qué es una brecha, cómo contenerla, evaluar el riesgo, cuándo notificar a la AEPD, cuándo avisar a los afectados y por qué hay que documentarla siempre.
+
+¿Sabrías qué hacer en tu empresa? Te revisamos cómo lo tenéis, sin compromiso: escríbenos por mensaje directo.
+
+Contenido divulgativo. No sustituye al asesoramiento legal.
+
+#rgpd #lopdgdd #brechadeseguridad #proteccióndedatos #aepd #pymes #autonomos #ciberseguridad #empresas #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-24-reel-album-compartido  (reel, 2026-12-24T19:00:00)
+============================================================
+Nochebuena: 40 fotos por WhatsApp… ¿otra vez? 📸🎄
+
+Crea un álbum compartido en la app de fotos de tu móvil, invita a la familia y que todos suban sus fotos al mismo sitio. Así nadie se queda sin la foto de la cena.
+
+¿Quién hace más fotos en tu familia? Etiquétalo 👇
+
+¡Felices fiestas de parte de todo el equipo de Smart Informática! 🎅
+
+#nochebuena #navidad #fotos #movil #trucos #consejostech #tecnologia #familia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-25-carrusel-sobremesa  (carrusel, 2026-12-25T19:00:00)
+============================================================
+Las 6 preguntas que nos hacen en las comidas familiares 🍽️💻
+
+Ordenador lento, fotos del móvil, cargadores, webs fiables, archivos sospechosos y errores raros: la respuesta rápida de un informático.
+
+¿Cuál te hacen a ti siempre? Cuéntanoslo en comentarios 👇
+Guárdalo para la próxima sobremesa y compártelo con el «informático» de tu familia.
+
+Síguenos para más consejos de informática y seguridad.
+
+#navidad #informaticos #trucos #ordenador #movil #seguridad #consejostech #tecnologia #familia #informatica #smartinformatica #madrid
+
+============================================================
+2026-12-26-reel-limpiar-portatil  (reel, 2026-12-26T19:00:00)
+============================================================
+¿Pantalla y teclado llenos de huellas? ✨💻
+
+Apaga y desenchufa, usa un paño suave de microfibra apenas húmedo y no pulverices líquido directamente sobre la pantalla. Un minuto y como nuevo.
+
+¿Cuándo limpiaste el tuyo por última vez? Cuéntanoslo en comentarios 👇
+
+Síguenos para más consejos de informática y seguridad.
+
+#portatil #limpieza #ordenador #trucos #mantenimiento #consejostech #tecnologia #informatica #smartinformatica #madrid
+
+TEMAS DE LA SEMANA 11 (no repetir): trampas de Navidad en internet; red de invitados del Wi-Fi; brecha de seguridad (72 h); álbum compartido de fotos; preguntas de sobremesa; limpiar el portátil.
+IDEAS SEMANA 12 (28 dic - 3 ene): estrenar dispositivo de Reyes (ajustes básicos para niños y mayores); repaso de lo mejor de 2026; trucos de PowerPoint; ordenar las fotos del móvil; felicitación de Año Nuevo del equipo.
+MÉTRICAS: cuando puedas, envíame alcance/guardados/compartidos de las semanas anteriores para ajustar qué formato funciona mejor.
+
+A REVISAR
+1. Carrusel del miércoles (brecha de seguridad, contenido RGPD): lleva el pie de aviso legal en todas las diapositivas. Comprueba que te encaja: notificación a la AEPD sin dilación indebida y, si es posible, en 72 horas desde que se tiene constancia, salvo que sea improbable que haya riesgo para los derechos y libertades; comunicación a los afectados si el riesgo es alto; registro de toda brecha.
+2. Estafas de Navidad: sin marcas reales; se menciona el 017 de INCIBE.
+3. Álbum compartido: el texto es genérico (la app de fotos del móvil); no se nombra ninguna marca de app.
+4. Red de invitados: no todos los routers la tienen (el reel lo dice).
+5. CTA de negocio del miércoles: confirma que te encaja ofrecer 'revisión sin compromiso'.
+6. Los reels llevan música original del repositorio (pistas 1, 2 y 3).
