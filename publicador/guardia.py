@@ -45,6 +45,7 @@ def actualizar_repo():
     # recoge un pack aprobado mientras esperábamos y el estado que hayan guardado otras ejecuciones
     r = git("pull", "--rebase", "--autostash", comprobar=False)
     if r.returncode != 0:
+        git("rebase", "--abort", comprobar=False)
         log(f"aviso: git pull falló ({r.stderr.strip()[:200]})")
 
 
@@ -56,7 +57,8 @@ def guardar_estado():
         return
     git("commit", "-m", "Actualizar estado de publicaciones")
     for intento in range(5):
-        git("pull", "--rebase", comprobar=False)
+        if git("pull", "--rebase", comprobar=False).returncode != 0:
+            git("rebase", "--abort", comprobar=False)
         if git("push", comprobar=False).returncode == 0:
             log("estado.json guardado en el repositorio")
             return
@@ -88,6 +90,7 @@ def dormir_hasta(momento):
 
 
 def publicar():
+    actualizar_repo()  # estado.json al día justo antes de publicar
     r = subprocess.run([sys.executable, os.path.join(RAIZ, "publicador", "publicar.py")], cwd=RAIZ)
     guardar_estado()
     return r.returncode

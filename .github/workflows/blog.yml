@@ -23,6 +23,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Siempre la última versión de main. Sin esto, una ejecución que ha estado en cola
+          # descarga el estado.json de cuando se creó y vuelve a publicar la pieza del día.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -88,12 +88,38 @@ def crear(pieza):
     return api("POST", f"{UID}/media_publish", {"creation_id": r["id"]})["id"]
 
 
+def ya_en_instagram(pieza, horas=24):
+    """Devuelve el id si esa misma publicación (mismo texto) ya salió en las últimas horas.
+
+    Segundo seguro contra repetidos: no depende de estado.json, sino de lo que hay en la cuenta.
+    Las stories no llevan texto, así que para ellas solo vale estado.json.
+    """
+    texto = " ".join(pieza.get("texto", "").split())
+    if not texto or pieza["tipo"] == "story":
+        return None
+    try:
+        r = api("GET", f"{UID}/media", {"fields": "id,caption,timestamp", "limit": "15"})
+    except Exception as e:  # noqa: BLE001
+        print(f"aviso: no se pudo consultar lo ya publicado ({e})", file=sys.stderr)
+        return None
+    desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=horas)
+    for m in r.get("data", []):
+        cuando = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if cuando >= desde and " ".join((m.get("caption") or "").split()) == texto:
+            return m["id"]
+    return None
+
+
 def comprobar():
     if not UID or not TOK:
         print("FALTAN los secretos IG_USER_ID / IG_TOKEN en GitHub (Settings > Secrets and variables > Actions)")
         sys.exit(1)
     r = api("GET", UID, {"fields": "username,media_count"})
     print(f"Conexión correcta con @{r.get('username')} ({r.get('media_count')} publicaciones)")
+    r = api("GET", f"{UID}/media", {"fields": "id,caption,timestamp,permalink", "limit": "50"})
+    for m in r.get("data", []):
+        titulo = (m.get("caption") or "").split("\n")[0][:60]
+        print(f"  {m['timestamp']} {m['id']} {m.get('permalink')} {titulo}")
 
 
 def main():
@@ -120,7 +146,11 @@ def main():
         if DRY:
             continue
         try:
-            media_id = crear(p)
+            media_id = ya_en_instagram(p)
+            if media_id:
+                print(f"[{pid}] ya estaba en Instagram: no se repite")
+            else:
+                media_id = crear(p)
             estado[pid] = {"estado": "publicada", "media_id": media_id, "en": ahora.isoformat()}
             print(f"[{pid}] publicada: {media_id}")
         except Exception as e:  # noqa: BLE001
