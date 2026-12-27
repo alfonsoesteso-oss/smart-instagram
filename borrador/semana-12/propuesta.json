@@ -1,0 +1,87 @@
+{
+  "piezas": [
+    {
+      "id": "2026-12-28-carrusel-capturas",
+      "tipo": "carrusel",
+      "fecha": "2026-12-28T19:00:00",
+      "medios": [
+        "carrusel-capturas-01.png",
+        "carrusel-capturas-02.png",
+        "carrusel-capturas-03.png",
+        "carrusel-capturas-04.png",
+        "carrusel-capturas-05.png",
+        "carrusel-capturas-06.png",
+        "carrusel-capturas-07.png",
+        "carrusel-capturas-08.png"
+      ],
+      "texto": "Cómo hacer una captura de pantalla en cada dispositivo 📸\n\nWindows, Mac, iPhone y Android: el atajo exacto para cada uno, en un minuto. Desliza y guárdalo para cuando lo necesites.\n\n¿Cuántas capturas tienes ahora mismo en el móvil? Cuéntanoslo en comentarios 👇\nGuárdalo y compártelo con quien siempre te pregunta cómo se hace.\n\nSíguenos para más trucos de informática y seguridad.\n\n#capturadepantalla #trucos #windows #mac #iphone #android #productividad #consejostech #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-29-reel-bluetooth",
+      "tipo": "reel",
+      "fecha": "2026-12-29T19:00:00",
+      "medios": [
+        "reel-bluetooth.mp4"
+      ],
+      "texto": "Frases típicas con el Bluetooth 🎧😅\n\n«No encuentra mis auriculares», «no suena nada», «se corta todo el rato»… Todos hemos estado ahí.\n\n¿Cuál es la tuya? Cuéntanoslo en comentarios 👇 Y etiqueta a quien siempre pelea con sus auriculares.\n\nSíguenos: informática sin dramas.\n\n#humor #bluetooth #auriculares #tecnologia #memes #informaticos #movil #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-30-carrusel-ia-trabajo",
+      "tipo": "carrusel",
+      "fecha": "2026-12-30T19:00:00",
+      "medios": [
+        "carrusel-ia-trabajo-01.png",
+        "carrusel-ia-trabajo-02.png",
+        "carrusel-ia-trabajo-03.png",
+        "carrusel-ia-trabajo-04.png",
+        "carrusel-ia-trabajo-05.png",
+        "carrusel-ia-trabajo-06.png",
+        "carrusel-ia-trabajo-07.png",
+        "carrusel-ia-trabajo-08.png"
+      ],
+      "texto": "6 reglas para usar IA en tu trabajo sin riesgos 🤖\n\nNo pegar contraseñas, cuidar los datos de clientes, evitar documentos confidenciales, revisar la privacidad, valorar una versión profesional y contrastar siempre las respuestas.\n\n¿Tu equipo ya usa IA? Te ayudamos a fijar unas normas sencillas, sin compromiso: escríbenos por mensaje directo.\n\nContenido divulgativo. No sustituye al asesoramiento legal.\n\n#ia #inteligenciaartificial #pymes #rgpd #proteccióndedatos #ciberseguridad #productividad #empresas #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2026-12-31-reel-foto-privacidad",
+      "tipo": "reel",
+      "fecha": "2026-12-31T19:00:00",
+      "medios": [
+        "reel-foto-privacidad.mp4"
+      ],
+      "texto": "Antes de publicar esa foto 📸\n\n1) Revisa quién puede verla. 2) Quita la ubicación si no hace falta. 3) Mira qué se ve en el fondo: pantallas, documentos, tarjetas…\n\n¡Feliz 2027! 🥂 ¿Subirás fotos esta noche? Cuéntanoslo en comentarios 👇\n\nSíguenos para más consejos de informática y seguridad.\n\n#privacidad #redessociales #nochevieja #ciberseguridad #fotos #seguridad #consejostech #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2027-01-01-carrusel-inventario",
+      "tipo": "carrusel",
+      "fecha": "2027-01-01T19:00:00",
+      "medios": [
+        "carrusel-inventario-01.png",
+        "carrusel-inventario-02.png",
+        "carrusel-inventario-03.png",
+        "carrusel-inventario-04.png",
+        "carrusel-inventario-05.png",
+        "carrusel-inventario-06.png",
+        "carrusel-inventario-07.png",
+        "carrusel-inventario-08.png"
+      ],
+      "texto": "¡Feliz 2027! 🎉 Empieza el año con tu informática en orden\n\nEquipos, licencias, cuentas, dominio y web, copias de seguridad y contactos de soporte: 6 cosas que toda pyme debería tener apuntadas.\n\n¿Te echamos una mano para ponerlo en orden? Revisamos tu situación sin compromiso: escríbenos por mensaje directo.\n\n#pymes #autonomos #empresas #organizacion #copiasdeseguridad #licencias #informatica #tecnologia #añonuevo #smartinformatica #madrid"
+    },
+    {
+      "id": "2027-01-02-reel-modo-oscuro",
+      "tipo": "reel",
+      "fecha": "2027-01-02T19:00:00",
+      "medios": [
+        "reel-modo-oscuro.mp4"
+      ],
+      "texto": "¿El modo oscuro ahorra batería? 🌙\n\nSolo de forma apreciable en pantallas OLED o AMOLED, que apagan los píxeles negros. En pantallas LCD apenas cambia. El ahorro real también depende del brillo y del uso.\n\n¿Lo usas? Cuéntanoslo en comentarios 👇\n\nSíguenos para más consejos de informática y seguridad.\n\n#modooscuro #bateria #movil #oled #smartphone #mitos #consejostech #tecnologia #informatica #smartinformatica #madrid"
+    },
+    {
+      "id": "2027-01-03-story-resumen",
+      "tipo": "story",
+      "fecha": "2027-01-03T20:00:00",
+      "medios": [
+        "story-domingo-resumen.png"
+      ]
+    }
+  ]
+}
